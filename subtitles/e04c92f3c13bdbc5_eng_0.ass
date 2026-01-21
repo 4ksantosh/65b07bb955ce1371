@@ -1,0 +1,179 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.31,0:00:03.69,Default,,0,0,0,,[screeching tires]
+Dialogue: 0,0:00:03.73,0:00:06.36,Default,,0,0,0,,{\i1}The fastest planet{\i0}
+Dialogue: 0,0:00:06.40,0:00:09.28,Default,,0,0,0,,{\i1}Plan your high-speed{\i0}
+Dialogue: 0,0:00:09.32,0:00:11.45,Default,,0,0,0,,{\i1}Velocitron is the only planet{\i0}
+Dialogue: 0,0:00:11.48,0:00:13.94,Default,,0,0,0,,{\i1}covered entirely in racetracks{\i0}
+Dialogue: 0,0:00:13.99,0:00:15.99,Default,,0,0,0,,{\i1}Put your rubber{\i0}
+Dialogue: 0,0:00:16.03,0:00:19.07,Default,,0,0,0,,{\i1}in every type of racing{\i0}
+Dialogue: 0,0:00:19.12,0:00:21.46,Default,,0,0,0,,{\i1}No speed limits means{\i0}
+Dialogue: 0,0:00:21.49,0:00:23.62,Default,,0,0,0,,{\i1}when you visit Velocitron!{\i0}
+Dialogue: 0,0:00:23.66,0:00:26.29,Default,,0,0,0,,{\i1}Don't just go... go fast!{\i0}
+Dialogue: 0,0:00:29.25,0:00:33.25,Default,,0,0,0,,♪♪
+Dialogue: 0,0:00:46.56,0:00:48.77,Default,,0,0,0,,{\i1}♪ More than meets the eye! ♪{\i0}
+Dialogue: 0,0:00:53.36,0:00:55.65,Default,,0,0,0,,Bee, I couldn't find
+Dialogue: 0,0:00:55.70,0:00:57.99,Default,,0,0,0,,of that Decepticon signal.
+Dialogue: 0,0:00:58.03,0:01:00.07,Default,,0,0,0,,I'm coming back.
+Dialogue: 0,0:01:04.20,0:01:07.04,Default,,0,0,0,,Ah, I am so bored!
+Dialogue: 0,0:01:09.38,0:01:11.59,Default,,0,0,0,,♪♪
+Dialogue: 0,0:01:15.05,0:01:16.05,Default,,0,0,0,,Hey...
+Dialogue: 0,0:01:20.47,0:01:22.93,Default,,0,0,0,,Never go hiking
+Dialogue: 0,0:01:22.97,0:01:25.51,Default,,0,0,0,,But sometimes you've got to
+Dialogue: 0,0:01:30.77,0:01:32.52,Default,,0,0,0,,Okay Bee.
+Dialogue: 0,0:01:32.57,0:01:35.07,Default,,0,0,0,,Find. The. Fun!
+Dialogue: 0,0:01:35.28,0:01:37.62,Default,,0,0,0,,Ehhh...
+Dialogue: 0,0:01:38.20,0:01:39.20,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:01:48.00,0:01:50.50,Default,,0,0,0,,♪♪
+Dialogue: 0,0:01:51.29,0:01:53.00,Default,,0,0,0,,Wow!
+Dialogue: 0,0:01:53.04,0:01:57.21,Default,,0,0,0,,Welcome to Velocitron!
+Dialogue: 0,0:01:58.67,0:02:01.47,Default,,0,0,0,,This is great, Bee!
+Dialogue: 0,0:02:01.51,0:02:02.72,Default,,0,0,0,,Good choice.
+Dialogue: 0,0:02:02.76,0:02:05.85,Default,,0,0,0,,I told you,
+Dialogue: 0,0:02:05.89,0:02:07.68,Default,,0,0,0,,Now, where's your friend?
+Dialogue: 0,0:02:07.73,0:02:10.19,Default,,0,0,0,,Don't you mean
+Dialogue: 0,0:02:10.23,0:02:13.19,Default,,0,0,0,,Blurr!
+Dialogue: 0,0:02:13.23,0:02:14.65,Default,,0,0,0,,Oh, nice paint job.
+Dialogue: 0,0:02:14.69,0:02:18.32,Default,,0,0,0,,Do those flames
+Dialogue: 0,0:02:18.36,0:02:20.95,Default,,0,0,0,,Yeah, they do. Can't wait
+Dialogue: 0,0:02:20.99,0:02:22.41,Default,,0,0,0,,and show you
+Dialogue: 0,0:02:22.45,0:02:23.62,Default,,0,0,0,,What are tail lights?
+Dialogue: 0,0:02:23.66,0:02:26.79,Default,,0,0,0,,I've never seen those
+Dialogue: 0,0:02:26.83,0:02:29.21,Default,,0,0,0,,I knew you two
+Dialogue: 0,0:02:29.25,0:02:31.92,Default,,0,0,0,,So, when and where
+Dialogue: 0,0:02:31.96,0:02:33.67,Default,,0,0,0,,Right now!
+Dialogue: 0,0:02:38.97,0:02:43.22,Default,,0,0,0,,[announcer] {\i1}Welcome to{\i0}
+Dialogue: 0,0:02:43.26,0:02:46.18,Default,,0,0,0,,You might be more comfortable
+Dialogue: 0,0:02:46.22,0:02:48.77,Default,,0,0,0,,But the best courses are off
+Dialogue: 0,0:02:48.81,0:02:50.44,Default,,0,0,0,,If you're up for it.
+Dialogue: 0,0:02:51.44,0:02:54.94,Default,,0,0,0,,Hmmm, is that a good one?
+Dialogue: 0,0:02:59.90,0:03:02.28,Default,,0,0,0,,Whoops, let me help you!
+Dialogue: 0,0:03:02.32,0:03:04.07,Default,,0,0,0,,Don't touch!
+Dialogue: 0,0:03:04.12,0:03:06.12,Default,,0,0,0,,What is... are you okay?
+Dialogue: 0,0:03:06.16,0:03:07.66,Default,,0,0,0,,Fine. Thanks.
+Dialogue: 0,0:03:07.70,0:03:11.00,Default,,0,0,0,,{\i1}Reports continue to pour in{\i0}
+Dialogue: 0,0:03:11.04,0:03:12.62,Default,,0,0,0,,{\i1}that has consumed{\i0}
+Dialogue: 0,0:03:14.38,0:03:17.47,Default,,0,0,0,,Could that be...
+Dialogue: 0,0:03:17.50,0:03:20.75,Default,,0,0,0,,Hey, uh... Hot Rod?
+Dialogue: 0,0:03:20.80,0:03:22.97,Default,,0,0,0,,Later, Bee, we've got
+Dialogue: 0,0:03:23.01,0:03:24.39,Default,,0,0,0,,Follow me, you two!
+Dialogue: 0,0:03:25.34,0:03:27.51,Default,,0,0,0,,See if you can keep up!
+Dialogue: 0,0:03:27.56,0:03:28.56,Default,,0,0,0,,But...
+Dialogue: 0,0:03:29.93,0:03:31.93,Default,,0,0,0,,Wait for me!
+Dialogue: 0,0:03:41.19,0:03:44.36,Default,,0,0,0,,Seekers? I'll give them
+Dialogue: 0,0:03:48.66,0:03:50.79,Default,,0,0,0,,[strafing noise]
+Dialogue: 0,0:03:50.83,0:03:52.46,Default,,0,0,0,,Ughhh!
+Dialogue: 0,0:03:57.46,0:04:01.26,Default,,0,0,0,,Bee? Now is not the time!
+Dialogue: 0,0:04:04.93,0:04:07.47,Default,,0,0,0,,♪♪
+Dialogue: 0,0:04:16.65,0:04:19.61,Default,,0,0,0,,[lazers firing]
+Dialogue: 0,0:04:25.91,0:04:28.62,Default,,0,0,0,,You better be remembering
+Dialogue: 0,0:04:30.12,0:04:31.33,Default,,0,0,0,,Woo!
+Dialogue: 0,0:04:32.91,0:04:34.70,Default,,0,0,0,,Best vacation ever!
+Dialogue: 0,0:04:34.75,0:04:37.13,Default,,0,0,0,,Yeah! Woo-hoo!
+Dialogue: 0,0:04:37.17,0:04:39.80,Default,,0,0,0,,Hey, Bee! Were you trying to
+Dialogue: 0,0:04:39.84,0:04:43.30,Default,,0,0,0,,Huh, I dunno!
+Dialogue: 0,0:04:43.34,0:04:45.22,Default,,0,0,0,,It's amazing!
+Dialogue: 0,0:04:45.26,0:04:47.97,Default,,0,0,0,,I could do this course with
+Dialogue: 0,0:04:48.01,0:04:49.80,Default,,0,0,0,,Whatever you say, Hot-Shot.
+Dialogue: 0,0:04:49.85,0:04:51.35,Default,,0,0,0,,That's Hot Rod.
+Dialogue: 0,0:04:51.39,0:04:54.69,Default,,0,0,0,,Hot Rod, Hot Dog...
+Dialogue: 0,0:04:54.73,0:04:56.36,Default,,0,0,0,,who comes in second
+Dialogue: 0,0:04:56.39,0:04:58.35,Default,,0,0,0,,Are we gonna talk
+Dialogue: 0,0:04:58.40,0:05:01.24,Default,,0,0,0,,Race! I vote race!
+Dialogue: 0,0:05:03.40,0:05:07.11,Default,,0,0,0,,[track activation noise]
+Dialogue: 0,0:05:09.74,0:05:12.24,Default,,0,0,0,,[screeching tires]
+Dialogue: 0,0:05:13.45,0:05:14.99,Default,,0,0,0,,Woo!
+Dialogue: 0,0:05:20.00,0:05:22.13,Default,,0,0,0,,[engines roaring]
+Dialogue: 0,0:05:27.13,0:05:29.17,Default,,0,0,0,,[screeching metal]
+Dialogue: 0,0:05:29.22,0:05:32.18,Default,,0,0,0,,Whoa! Ugh, huh!
+Dialogue: 0,0:05:32.81,0:05:35.27,Default,,0,0,0,,Ahh! Whoa!!
+Dialogue: 0,0:05:35.31,0:05:37.10,Default,,0,0,0,,Are you ok?
+Dialogue: 0,0:05:37.14,0:05:39.68,Default,,0,0,0,,Forgot to mention,
+Dialogue: 0,0:05:39.73,0:05:41.32,Default,,0,0,0,,Sorry, Hot Dog.
+Dialogue: 0,0:05:41.35,0:05:43.02,Default,,0,0,0,,You knew about that hazard!
+Dialogue: 0,0:05:43.07,0:05:44.99,Default,,0,0,0,,Home track advantage!
+Dialogue: 0,0:05:45.03,0:05:46.28,Default,,0,0,0,,Wait a second...
+Dialogue: 0,0:05:46.32,0:05:49.91,Default,,0,0,0,,Don't come to Velocitron
+Dialogue: 0,0:05:46.32,0:05:49.91,Default,,0,0,0,,the pro's.
+Dialogue: 0,0:05:49.95,0:05:51.41,Default,,0,0,0,,Where I come from,
+Dialogue: 0,0:05:51.45,0:05:54.04,Default,,0,0,0,,who's the fastest,
+Dialogue: 0,0:05:54.08,0:05:57.71,Default,,0,0,0,,Uh... that doesn't look right.
+Dialogue: 0,0:05:59.92,0:06:02.05,Default,,0,0,0,,That drone is gonna crash!
+Dialogue: 0,0:06:04.30,0:06:05.30,Default,,0,0,0,,Ahh!
+Dialogue: 0,0:06:06.59,0:06:09.14,Default,,0,0,0,,Arghhh!
+Dialogue: 0,0:06:12.93,0:06:13.68,Default,,0,0,0,,[screeching metal]
+Dialogue: 0,0:06:13.72,0:06:15.10,Default,,0,0,0,,Aghh!
+Dialogue: 0,0:06:17.81,0:06:18.81,Default,,0,0,0,,Ahhh!
+Dialogue: 0,0:06:20.31,0:06:23.44,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:06:23.48,0:06:25.27,Default,,0,0,0,,What's with that thing?
+Dialogue: 0,0:06:25.32,0:06:28.78,Default,,0,0,0,,It's just a road repair drone.
+Dialogue: 0,0:06:28.82,0:06:30.82,Default,,0,0,0,,rust!
+Dialogue: 0,0:06:31.49,0:06:34.29,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:06:34.33,0:06:36.29,Default,,0,0,0,,That's not good.
+Dialogue: 0,0:06:36.33,0:06:38.79,Default,,0,0,0,,Get out of here!
+Dialogue: 0,0:06:41.46,0:06:43.34,Default,,0,0,0,,What's happening?
+Dialogue: 0,0:06:45.79,0:06:47.46,Default,,0,0,0,,[Blurr]
+Dialogue: 0,0:06:47.50,0:06:50.84,Default,,0,0,0,,[Bumblebee] The plague of rust!
+Dialogue: 0,0:06:50.88,0:06:51.96,Default,,0,0,0,,Watch out!
+Dialogue: 0,0:06:56.51,0:06:58.14,Default,,0,0,0,,That was close!
+Dialogue: 0,0:06:58.18,0:06:59.81,Default,,0,0,0,,Blurr, what do we do?
+Dialogue: 0,0:06:59.85,0:07:02.44,Default,,0,0,0,,Follow me!
+Dialogue: 0,0:07:06.07,0:07:08.11,Default,,0,0,0,,Gotta find somewhere safe!
+Dialogue: 0,0:07:12.53,0:07:15.16,Default,,0,0,0,,♪♪
+Dialogue: 0,0:07:20.25,0:07:22.46,Default,,0,0,0,,Sorry, Bee!
+Dialogue: 0,0:07:27.17,0:07:30.51,Default,,0,0,0,,Windblade!
+Dialogue: 0,0:07:30.55,0:07:33.01,Default,,0,0,0,,Shoot them out of the sky!
+Dialogue: 0,0:07:34.18,0:07:35.97,Default,,0,0,0,,Yes, captain!
+Dialogue: 0,0:07:40.02,0:07:42.27,Default,,0,0,0,,Worst vacation ever!
+Dialogue: 0,0:07:42.31,0:07:45.31,Default,,0,0,0,,I thought the rust plague
+Dialogue: 0,0:07:45.35,0:07:48.15,Default,,0,0,0,,Well the rust is here,
+Dialogue: 0,0:07:48.19,0:07:51.53,Default,,0,0,0,,We'll be safe here!
+Dialogue: 0,0:07:51.57,0:07:54.07,Default,,0,0,0,,No way! I've heard
+Dialogue: 0,0:07:54.11,0:07:55.95,Default,,0,0,0,,It consumes everything.
+Dialogue: 0,0:07:55.99,0:07:58.03,Default,,0,0,0,,We have to get off
+Dialogue: 0,0:07:58.08,0:08:00.87,Default,,0,0,0,,Bee's right We have to get
+Dialogue: 0,0:08:00.91,0:08:03.29,Default,,0,0,0,,What? I'm not going anywhere.
+Dialogue: 0,0:08:03.33,0:08:05.08,Default,,0,0,0,,Velocitron is my home.
+Dialogue: 0,0:08:05.12,0:08:07.12,Default,,0,0,0,,[crashing noise]
+Dialogue: 0,0:08:07.17,0:08:09.21,Default,,0,0,0,,[Blurr gasps]
+Dialogue: 0,0:08:09.75,0:08:11.21,Default,,0,0,0,,Agh!
+Dialogue: 0,0:08:12.97,0:08:14.01,Default,,0,0,0,,Ehh, huh?
+Dialogue: 0,0:08:16.59,0:08:19.89,Default,,0,0,0,,I can get you there,
+Dialogue: 0,0:08:19.93,0:08:22.27,Default,,0,0,0,,[lazers firing]
+Dialogue: 0,0:08:27.60,0:08:30.35,Default,,0,0,0,,Weapons... weapons!
+Dialogue: 0,0:08:36.66,0:08:37.66,Default,,0,0,0,,Yes!
+Dialogue: 0,0:08:48.08,0:08:49.08,Default,,0,0,0,,No!
+Dialogue: 0,0:08:50.17,0:08:52.05,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:08:54.51,0:08:56.30,Default,,0,0,0,,Agh!
+Dialogue: 0,0:09:01.64,0:09:04.27,Default,,0,0,0,,There! Up ahead!
+Dialogue: 0,0:09:04.31,0:09:06.98,Default,,0,0,0,,[Bumblebee] We're cut off.
+Dialogue: 0,0:09:07.02,0:09:09.56,Default,,0,0,0,,[Hot Rod] Down below! There's
+Dialogue: 0,0:09:15.49,0:09:17.58,Default,,0,0,0,,Follow me!
+Dialogue: 0,0:09:22.66,0:09:25.16,Default,,0,0,0,,[Windblade]
+Dialogue: 0,0:09:29.54,0:09:33.34,Default,,0,0,0,,♪♪
+Dialogue: 0,0:09:35.26,0:09:37.10,Default,,0,0,0,,Nooo!
+Dialogue: 0,0:09:39.30,0:09:40.93,Default,,0,0,0,,How do you turn this thing on?
+Dialogue: 0,0:09:43.68,0:09:46.60,Default,,0,0,0,,Let's roll!
+Dialogue: 0,0:09:46.64,0:09:50.44,Default,,0,0,0,,Wait! We can't let the rust
+Dialogue: 0,0:09:50.48,0:09:52.19,Default,,0,0,0,,But that means someone
+Dialogue: 0,0:09:52.23,0:09:54.32,Default,,0,0,0,,and shut down
+Dialogue: 0,0:09:54.36,0:09:57.03,Default,,0,0,0,,You two go.
+Dialogue: 0,0:09:57.07,0:09:58.65,Default,,0,0,0,,There's got to be another way.
+Dialogue: 0,0:09:58.70,0:10:00.99,Default,,0,0,0,,This is my planet.
+Dialogue: 0,0:10:01.03,0:10:03.62,Default,,0,0,0,,Besides, I may not have been
+Dialogue: 0,0:10:05.24,0:10:06.24,Default,,0,0,0,,Blurr!
+Dialogue: 0,0:10:13.17,0:10:15.51,Default,,0,0,0,,He really is the fastest!
+Dialogue: 0,0:10:24.26,0:10:26.68,Default,,0,0,0,,[Bee gasps]
+Dialogue: 0,0:10:26.72,0:10:30.39,Default,,0,0,0,,Whoa! Ugh!
+Dialogue: 0,0:10:31.27,0:10:33.27,Default,,0,0,0,,♪♪
